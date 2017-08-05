@@ -1,1 +1,1 @@
-..
+Pick the language from grammar in the editor using ctrl-shift-L or by clicking the current grammar name in the status bar, presumably you need _R_. 
