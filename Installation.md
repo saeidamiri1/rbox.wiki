@@ -1,10 +1,11 @@
 ### 1.  Install [Jupter](http://jupyter.org/)
 
 
-### 2. Install ATOM and  install the  **_hydrogen_**, **_script_**,  **_termination_**, and **_beauty_**, in it. 
+### 2. Install [ATOM](https://atom.io/) 
 
-### 3. Install [IRkernel](https://irkernel.github.io/installation/ )
+### 3 install the  **_hydrogen_**, **_script_**,  **_termination_**, and **_beauty_**, in it. 
 
+### 4. Install [IRkernel](https://irkernel.github.io/installation/ )
 
 It can be done using 
 ```
@@ -12,4 +13,4 @@ install.packages(c('repr', 'IRdisplay', 'evaluate', 'crayon', 'pbdZMQ', 'devtool
 devtools::install_github('IRkernel/IRkernel')
 ```
 
-### 4. Install RBOX in Atom 
+### 5. Install RBOX in Atom 
