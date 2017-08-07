@@ -9,9 +9,17 @@ It facilitate with Jupter via hydrogen, you can select the codes and by clicking
   
 
 ### Run via Terminal
+ATOM has access to the terminal, and the code can be transfer to it, click on the plus mark on the left down and open a terminal 
+<img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig2.png" width="150">
 
+<img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig3.png" width="150">
+
+You can open several terminals and use simultaneously. Presumably your R is accessible via editor, type ``R`` to run R, then type your codes in the Atom editor and press _shift+alt+R_ to run codes line by line, or select lines and press 
+shift+alt+R.  For instance type the following codes, select them and press _shift+alt+R_  to see advanced plot via plotly.  
 
 Example: Type the following codes, then press shift+alt+R, to see the run 
+
+
 ```
 library("plotly")
 set.seed(100)
