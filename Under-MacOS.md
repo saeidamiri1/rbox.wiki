@@ -1,11 +1,31 @@
-Pick the language from grammar in the editor using ctrl-shift-L or by clicking the current grammar name in the status bar, presumably you need _R_. 
+### abbreviation 
+ctrl-shift-L
+
+cmd+enter
+
+shift+alt+R
+
+### 
+Pick the language from grammar in the editor using _**ctrl-shift-L**_ or by clicking the current grammar name in the status bar, presumably you need _R_. 
 
 <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig1.png" width="200">
 
 Type you codes, the ``Rbox`` has autofill, so by typing the first letter of function, it appears, by clicking it type in editor, for instance if has for different structures, you can select the right one. 
 
 ### Run via text
-It facilitate with Jupter via hydrogen, you can select the codes and by clicking cmd+enter to run. To see the help about function, add the  `` display`` function before ``help`` to have very good view or result, it is define in the autofill, for instance to see help about mean, ``display(help(mean))``. The function  ``display()`` is vey usefull to see the output in the editor. 
+It facilitate with Jupter via hydrogen, you can select the codes and by clicking _**cmd+enter**_ to run. 
+
+**Remark**, The recalling help of functions or objects in the text editor does not provide a good windows, to have a better presentation, add the  `` display`` function before ``help``, for instance to see the help about ``mean``, type ``display(help(mean))``. The function ``display()`` is very useful to see the output in the editor. 
+
+**Remark**: The size of plot might not be desirable, you can easily get the appropriate one using ``options()```, see the following
+
+```
+library(repr)
+x<-rnorm(10)
+
+options(repr.plot.width=4, repr.plot.height=3)
+hist(x)$plot
+```
   
 
 ### Run via Terminal
