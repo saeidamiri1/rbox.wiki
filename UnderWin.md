@@ -13,7 +13,7 @@ Pick the language from grammar in the editor using _**ctrl-shift-L**_ or by clic
 Type you codes, the ``Rbox`` has autofill, so by typing the first letter of function, it appears, by clicking it type in editor, for instance if has for different structures, you can select the right one. 
 
 ### Run via text
-It facilitate with Jupter via hydrogen, you can select the codes and by clicking _**cmd+enter**_ to run. 
+It facilitate with Jupyter via hydrogen, you can select the codes and by clicking _**ctrl+enter**_ to run. 
 
 **Remark**, The recalling help of functions or objects in the text editor does not provide a good windows, to have a better presentation, add the  `` display`` function before ``help``, for instance to see the help about ``mean``, type ``display(help(mean))``. The function ``display()`` is very useful to see the output in the editor. 
 
@@ -34,8 +34,8 @@ ATOM has access to the terminal, and the code can be transfer to it, click on th
 
 <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig3.png" width="150">
 
-You can open several terminals and use simultaneously. Presumably your R is accessible via editor, type ``R`` to run R, then type your codes in the Atom editor and press _shift+alt+R_ to run codes line by line, or select lines and press 
-shift+alt+R.  For instance type the following codes, select them and press _shift+alt+R_  to see advanced plot via plotly.  
+You can open several terminals and use them simultaneously. Presumably your R is accessible via editor, type ``R`` to run R, then type your codes in the Atom editor and press _alt+R_ to run codes line by line, or select lines and press 
+_alt+R_.  For instance type the following codes, select them and press _alt+R_.  
 
 Example: Type the following codes, then press shift+alt+R, to see the run 
 
@@ -53,4 +53,4 @@ table(iris$Species,kc$cluster)
 
 
 
-<img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/rec2b.gif">
+<img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/rec2.gif">
