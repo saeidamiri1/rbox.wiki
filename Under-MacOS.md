@@ -1,19 +1,20 @@
 ### abbreviation 
-ctrl-shift-L
+ctrl-shift-L: to select Gramar.
 
-cmd+enter
+cmd+enter: Run code in-line.
 
-shift+alt+R
+shift+alt+R: paste scripts in Terminal. 
 
 ### 
 Pick the language from grammar in the editor using _**ctrl-shift-L**_ or by clicking the current grammar name in the status bar, presumably you need _R_. 
 
 <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig1.png" width="200">
 
-Type you codes, the ``Rbox`` has autofill, so by typing the first letter of function, it appears, by clicking it type in editor, for instance if has for different structures, you can select the right one. 
+Type your codes, the ``Rbox`` has auto-fill; by typing the first letter of function it appears, and by enter on it, the function will appear in the editor.
 
-### Run via text
-It facilitate with Jupter via hydrogen, you can select the codes and by clicking _**cmd+enter**_ to run. 
+### Run inline
+The code can be run inline, the package Hydrogen provides a modern approach of using Jupyter kernels in Atom. It lets you choose which codes (the whole file, a single line, and a selection) you want to run.  The combination of Hydrogen and Atom provide unique tool to run code inline and in real time to develop the scripts because can keep track of objects and rerun.  Editor should recognize the kernel, you should see, otherwise from the menu _Packages\rbox\Select kernel_  (?????) select R as the kernel of editor. Select a chuck of codes and pressing _**cmd+enter**_ to run the scripts. 
+
 
 **Remark**, The recalling help of functions or objects in the text editor does not provide a good windows, to have a better presentation, add the  `` display`` function before ``help``, for instance to see the help about ``mean``, type ``display(help(mean))``. The function ``display()`` is very useful to see the output in the editor. 
 
