@@ -41,20 +41,14 @@ Example: Type the following codes, then press shift+alt+R, to see the run
 
 
 ```
-library("plotly")
-set.seed(100)
-x <- rnorm(1000)
-y <- rchisq(1000, df = 1, ncp = 0)
-group <- sample(LETTERS[1:5], size = 1000, replace = T)
-size <- sample(1:5, size = 1000, replace = T)
+iris<-datasets::iris
 
-ds <- data.frame(x, y, group, size)
-p <- plot_ly(ds, x = x, y = y, mode = "markers", split = group, size = size) %>%layout(title = "Scatter Plot")
+newiris<-iris
+newiris$Species<-NULL
 
-htmlFile <- tempfile(fileext = '.html')
-htmlwidgets::saveWidget(p, "fig1.html")
-fig1a<-paste(getwd(),"/fig1.html",sep="")
-utils::browseURL(fig1a)
+kc<-kmean(newiris,3)
+
+table(iris$Species,kc$cluster)
 ```
 
 
