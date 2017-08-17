@@ -26,7 +26,7 @@ x<-rnorm(10)
 options(repr.plot.width=4, repr.plot.height=3)
 hist(x)$plot
 ```
-  
+  ![rec1](https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/rec1.gif)
 
 ### Run via Terminal
 ATOM has access to the terminal, and the code can be transfer to it, click on the plus mark on the left down and open a terminal 
@@ -56,3 +56,7 @@ htmlwidgets::saveWidget(p, "fig1.html")
 fig1a<-paste(getwd(),"/fig1.html",sep="")
 utils::browseURL(fig1a)
 ```
+
+
+
+<img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/rec2b.gif">
