@@ -42,7 +42,7 @@ Rbox has menu to run command
 
 **Note**, The recalling help of functions or objects in the text editor does not provide a good windows, to have a better presentation, add the  `` display`` function before ``help``, for instance to see the help about ``mean``, type ``display(help(mean))``. The function ``display()`` is very useful to see the output in the editor. 
 
-**Note**: The size of plot might not be desirable, you can easily get the appropriate one using ``options()```, see the following
+**Note**: The size of plot might not be desirable, you can easily get the appropriate one using ```options()```, see the following
 
 ```
 library(repr)
