@@ -5,7 +5,7 @@ _**ctrl-shift-L**_: select Gramar.
 
 _**shift+ctrl+K**_: select Kernel
 
-_**cmd+enter**_: run code in-line.
+_**ctrl+enter**_: run code in-line.
 
 _**ctrl-C**_: interrupt R
 
@@ -27,11 +27,11 @@ The code can be run inline, the package Hydrogen provides a modern approach of u
 
   ![rec1](https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/rec1.gif)
 
-The Atom should recognize the kernel, you should see <img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/Ridle.png"  width="50" height="20"> which means Atom has access the R's kernel, otherwise you manually should choose the R's kernel from the menu _Packages\rbox\Select kernel_  (_**shift+ctrl+L**_) as the kernel of editor. Then select a chuck of codes and pressing _**cmd+enter**_ to run the scripts. 
+The Atom should recognize the kernel, you should see <img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/Ridle.png"  width="50" height="20"> which means Atom has access the R's kernel, otherwise you manually should choose the R's kernel from the menu _Packages\rbox\Select kernel_  (_**shift+ctrl+L**_) as the kernel of editor. Then select a chuck of codes and pressing _**ctrl+enter**_ to run the scripts. 
 
 Rbox has menu to run the commands
 
-<img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/menu.png"  width="200" height="200">,
+<img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/menuwin.png"  width="200" height="200">,
 
 **Note**: one can interrupt R (_**ctrl-c**_),  quit or shutdown kernel R (_**shift-ctrl-q**_), and restart R 
 (_**shift-ctrl-r**_).
