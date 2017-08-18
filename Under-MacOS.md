@@ -1,9 +1,11 @@
 ### abbreviation 
-ctrl-shift-L: to select Gramar.
+_**ctrl-shift-L**_: to select Gramar.
 
-cmd+enter: Run code in-line.
+_**cmd+enter**_: Run code in-line.
 
-shift+alt+R: paste scripts in Terminal. 
+_**shift+alt+R**_: paste scripts in Terminal. 
+
+_**shift+ctrl+K**_: Select Kernel
 
 ### 
 Pick the language from grammar in the editor using _**ctrl-shift-L**_ or by clicking the current grammar name in the status bar, presumably you need _R_. 
@@ -13,7 +15,7 @@ Pick the language from grammar in the editor using _**ctrl-shift-L**_ or by clic
 Type your codes, the ``Rbox`` has auto-fill; by typing the first letter of function it appears, and by enter on it, the function will appear in the editor.
 
 ### Run inline
-The code can be run inline, the package Hydrogen provides a modern approach of using Jupyter kernels in Atom. It lets you choose which codes (the whole file, a single line, and a selection) you want to run.  The combination of Hydrogen and Atom provide unique tool to run code inline and in real time to develop the scripts because can keep track of objects and rerun.  Editor should recognize the kernel, you should see, otherwise from the menu _Packages\rbox\Select kernel_  (?????) select R as the kernel of editor. Select a chuck of codes and pressing _**cmd+enter**_ to run the scripts. 
+The code can be run inline, the package Hydrogen provides a modern approach of using Jupyter kernels in Atom. It lets you choose which codes (the whole file, a single line, and a selection) you want to run.  The combination of Hydrogen and Atom provide unique tool to run code inline and in real time to develop the scripts because can keep track of objects and rerun.  Editor should recognize the kernel, you should see, otherwise from the menu _Packages\rbox\Select kernel_  (_**shift+ctrl+L**_) select R as the kernel of editor. Select a chuck of codes and pressing _**cmd+enter**_ to run the scripts. 
 
 
 **Remark**, The recalling help of functions or objects in the text editor does not provide a good windows, to have a better presentation, add the  `` display`` function before ``help``, for instance to see the help about ``mean``, type ``display(help(mean))``. The function ``display()`` is very useful to see the output in the editor. 
