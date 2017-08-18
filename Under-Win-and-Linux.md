@@ -67,4 +67,4 @@ table(iris$Species,kc$cluster)
 
 
 
-<img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/rec2.gif">
+<img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/rec2win.gif">
