@@ -49,7 +49,7 @@ hist(x)$plot
 ```
 
 ### Run via Terminal
-The code can be run in the terminal without leaving Atom. It accesses to the terminal, and the code can be transfer to it, click on the plus mark on the left down <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig2.png" width="100"> to open a terminal, typing ```R``` to run R in the terminal. To transfer the codes to terminal, select codes and press  _shift+alt+R_,  the scripts can be executed line by line as well. Atom grammar accesses to several programming languages, by opening new tabs or new windows one can run different codes without interact each other.
+The code can be run in the terminal without leaving Atom. It accesses to the terminal, and the code can be transfer to it, click on the plus mark on the left down <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig2.png" width="100"> to open a terminal, typing ```R``` (```R.exe```) to run R in the terminal. To transfer the codes to terminal, select codes and press  _shift+alt+R_,  the scripts can be executed line by line as well. Atom grammar accesses to several programming languages, by opening new tabs or new windows one can run different codes without interact each other.
 
 Example: Type the following codes, then press _shift+alt+R_ to see the run them.  
 
