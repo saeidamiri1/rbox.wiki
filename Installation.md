@@ -2,7 +2,7 @@
 
 ### 2. Install [ATOM](https://atom.io/) 
 
-### 3 install the  **_hydrogen_**, **_termination_**, and **_beauty_**, in it. 
+### 3 install the  **_hydrogen_**, **_termination_**, and **_beauty_**, in ATOM. 
 
 ### 4. Install [IRkernel](https://irkernel.github.io/installation/ )
 
