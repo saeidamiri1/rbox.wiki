@@ -1,7 +1,7 @@
 ## Shortcut  Keys 
 ------------------
 
-_**ctrl-shift-L**_: select Gramar
+_**shift+ctrl-L**_: select Gramar
 
 _**shift+ctrl+K**_: select Kernel
 
