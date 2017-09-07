@@ -17,7 +17,7 @@ _**shift-ctrl-Q**_:  quit or shutdown R
 
 _**shift-ctrl-R**_: restart R
 
-_**shift+alt+R**_: paste scripts in Terminal. 
+_**shift+alt+R**_: paste scripts in Terminal
 
 ------------------
 
