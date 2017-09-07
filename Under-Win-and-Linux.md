@@ -1,11 +1,15 @@
 ## Shortcut  Keys 
 ------------------
 
-_**ctrl-shift-L**_: select Gramar.
+_**ctrl-shift-L**_: select Gramar
 
 _**shift+ctrl+K**_: select Kernel
 
-_**ctrl+enter**_: run code in-line.
+_**shift+ctrl+W**_: Open Watch
+
+_**shift+ctrl+O**_: Show the result in new window
+
+_**ctrl+enter**_: run code in-line
 
 _**ctrl-C**_: interrupt R
 
@@ -13,7 +17,7 @@ _**shift-ctrl-Q**_:  quit or shutdown R
 
 _**shift-ctrl-R**_: restart R
 
-_**alt+R**_: paste scripts in Terminal. 
+_**alt+R**_: paste scripts in Terminal
 
 ------------------
 
