@@ -1,7 +1,7 @@
 ## Shortcut  Keys 
 ------------------
 
-_**shift+ctrl-L**_: select Gramar
+_**shift+ctrl+L**_: select Gramar
 
 _**shift+ctrl+K**_: select Kernel
 
@@ -11,18 +11,18 @@ _**shift+ctrl+O**_: Show the result in new window
 
 _**ctrl+enter**_: run code in-line
 
-_**ctrl-C**_: interrupt R
+_**ctrl+C**_: interrupt R
 
-_**shift-ctrl-Q**_:  quit or shutdown R 
+_**shift-ctrl+Q**_:  quit or shutdown R 
 
-_**shift-ctrl-R**_: restart R
+_**shift+ctrl+R**_: restart R
 
 _**alt+R**_: paste scripts in Terminal
 
 ------------------
 
 ### 
-First choose the language from the grammar in the editor using the  _**ctrl-shift-L**_ or by clicking the current grammar name in the status bar <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig1.png" width="200">, presumably you need _R_. 
+First choose the language from the grammar in the editor using the  _**ctrl+shift+L**_ or by clicking the current grammar name in the status bar <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig1.png" width="200">, presumably you need _R_. 
 
 Type your codes, the Atom has auto-fill; by typing the first letter of function it appears that can be selected entering it. 
 
@@ -37,8 +37,8 @@ Rbox has menu to run the commands
 
 <img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/menuwin.png"  width="200" height="200">,
 
-**Note**: one can interrupt R (_**ctrl-C**_),  quit or shutdown kernel R (_**shift-ctrl-Q**_), and restart R 
-(_**shift-ctrl-R**_).
+**Note**: one can interrupt R (_**ctrl+C**_),  quit or shutdown kernel R (_**shift+ctrl-Q**_), and restart R 
+(_**shift+ctrl+R**_).
 
 **Note**: the recalling help in the text editor does not provide a good windows, to have a better presentation, add the  `` display`` function before ``help``, for instance to see the help about ``mean``, type ``display(help(mean))``. The function ``display()`` is very useful to see the output in the editor. 
 
