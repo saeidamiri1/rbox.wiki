@@ -1,28 +1,28 @@
 ## Shortcut  Keys 
 ------------------
 
-_**shift+ctrl-l**_: select Gramar
+_**shift+ctrl-L**_: select Gramar
 
-_**shift+ctrl+k**_: select Kernel
+_**shift+ctrl+K**_: select Kernel
 
-_**shift+ctrl+w**_: Open Watch
+_**shift+ctrl+W**_: Open Watch
 
-_**shift+ctrl+o**_: Show the result in new window
+_**shift+ctrl+O**_: Show the result in new window
 
 _**ctrl+enter**_: run code in-line
 
-_**ctrl-c**_: interrupt R
+_**ctrl-C**_: interrupt R
 
-_**shift-ctrl-q**_:  quit or shutdown R 
+_**shift-ctrl-Q**_:  quit or shutdown R 
 
-_**shift-ctrl-r**_: restart R
+_**shift-ctrl-R**_: restart R
 
-_**alt+r**_: paste scripts in Terminal
+_**alt+R**_: paste scripts in Terminal
 
 ------------------
 
 ### 
-First choose the language from the grammar in the editor using the  _**ctrl-shift-l**_ or by clicking the current grammar name in the status bar <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig1.png" width="200">, presumably you need _R_. 
+First choose the language from the grammar in the editor using the  _**ctrl-shift-L**_ or by clicking the current grammar name in the status bar <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig1.png" width="200">, presumably you need _R_. 
 
 Type your codes, the Atom has auto-fill; by typing the first letter of function it appears that can be selected entering it. 
 
@@ -31,14 +31,14 @@ The code can be run inline, the package Hydrogen provides a modern approach of u
 
   ![rec1](https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/rec1.gif)
 
-The Atom should recognize the kernel, you should see <img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/Ridle.png"  width="50" height="20"> which means Atom has access the R's kernel, otherwise you manually should choose the R's kernel from the menu _Packages\rbox\Select kernel_  (_**shift+ctrl+l**_) as the kernel of editor. Then select a chuck of codes and pressing _**ctrl+enter**_ to run the scripts. If you want to have the outputs in a separate window, press _**shift+ctrl+o**_. Hydrogen can create small windows to type and run the codes with messing the main codes, it can be done using _**shift+ctrl+w**_. 
+The Atom should recognize the kernel, you should see <img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/Ridle.png"  width="50" height="20"> which means Atom has access the R's kernel, otherwise you manually should choose the R's kernel from the menu _Packages\rbox\Select kernel_  (_**shift+ctrl+L**_) as the kernel of editor. Then select a chuck of codes and pressing _**ctrl+enter**_ to run the scripts. If you want to have the outputs in a separate window, press _**shift+ctrl+O**_. Hydrogen can create small windows to type and run the codes with messing the main codes, it can be done using _**shift+ctrl+W**_. 
 
 Rbox has menu to run the commands
 
 <img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/menuwin.png"  width="200" height="200">,
 
-**Note**: one can interrupt R (_**ctrl-c**_),  quit or shutdown kernel R (_**shift-ctrl-q**_), and restart R 
-(_**shift-ctrl-r**_).
+**Note**: one can interrupt R (_**ctrl-C**_),  quit or shutdown kernel R (_**shift-ctrl-Q**_), and restart R 
+(_**shift-ctrl-R**_).
 
 **Note**: the recalling help in the text editor does not provide a good windows, to have a better presentation, add the  `` display`` function before ``help``, for instance to see the help about ``mean``, type ``display(help(mean))``. The function ``display()`` is very useful to see the output in the editor. 
 
@@ -55,7 +55,7 @@ hist(x)$plot
 ### Run via Terminal
 The code can be run in the terminal without leaving Atom. It accesses to the terminal, and the code can be transfer to it, click on the plus mark on the left down <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig2.png" width="100"> to open a terminal, typing ```R``` (```R.exe```) to run R in the terminal. To transfer the codes to terminal, select codes and press  _shift+alt+r_,  the scripts can be executed line by line as well. Atom grammar accesses to several programming languages, by opening new tabs or new windows one can run different codes without interact each other.
 
-Example: Type the following codes, then press _shift+alt+r_ to see the run them.  
+Example: Type the following codes, then press _shift+alt+R_ to see the run them.  
 
 
 ```
