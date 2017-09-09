@@ -1,28 +1,30 @@
 ## Shortcut  Keys 
 ------------------
 
-_**shift+ctrl+L**_: select Gramar
+_**Shift+Ctrl+L**_: select Gramar
 
-_**shift+ctrl+K**_: select Kernel
+_**Shift+Ctrl+K**_: select Kernel
 
-_**shift+ctrl+W**_: Open Watch
+_**Shift+Ctrl+W**_: Open Watch
 
-_**shift+ctrl+O**_: Show the result in new window
+_**Shift+Ctrl+E**_: Remove Watch
 
-_**cmd+enter**_: run code in-line
+_**Shift+Ctrl+O**_: Show the result in new window
 
-_**ctrl+C**_: interrupt R
+_**Cmd+enter**_: Run code in-line
 
-_**shift+ctrl+Q**_:  quit or shutdown R 
+_**Ctrl+C**_: Interrupt R
 
-_**shift+ctrl+R**_: restart R
+_**Shift+Ctrl+Q**_:  Quit or shutdown R 
 
-_**shift+alt+R**_: paste scripts in Terminal
+_**Shift+Ctrl+R**_: Restart R
+
+_**Shift+Alt+R**_: Paste scripts in Terminal
 
 ------------------
 
 ### 
-First choose the language from the grammar in the editor using the  _**ctrl+shift+L**_ or by clicking the current grammar name in the status bar <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig1.png" width="200">, presumably you need _R_. 
+First choose the language from the grammar in the editor using the  _**Shift+Ctrl+L**_ or by clicking the current grammar name in the status bar <img src="https://github.com/saeidamiri1/rbox/blob/forwiki/fig1.png" width="200">, presumably you need _R_. 
 
 Type your script in the editor, the Atom has auto-fill; by typing the first letter of function it appears that can be selected entering it. 
 
@@ -31,7 +33,7 @@ The code can be run inline, the package Hydrogen provides a modern approach of u
 
   ![rec1](https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/rec1.gif)
 
-The Atom should recognize the kernel, you should see <img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/Ridle.png"  width="50" height="20"> which means Atom has access the R's kernel, otherwise you should manually choose the R's kernel from the menu _Packages\rbox\Select kernel_  (_**shift+ctrl+L**_) as the kernel of editor. Then select scripts and pressing _**cmd+enter**_ to run it. If you want to have the outputs in a separate window, press _**shift+ctrl+o**_. Hydrogen can create small windows to type and run the codes with messing the main codes, it can be done using _**shift+ctrl+W**_. 
+The Atom should recognize the kernel, you should see <img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/Ridle.png"  width="50" height="20"> which means Atom has access the R's kernel, otherwise you should manually choose the R's kernel from the menu _Packages\rbox\Select kernel_  (_**Shift+Ctrl+L**_) as the kernel of editor. Then select scripts and pressing _**cmd+enter**_ to run it. If you want to have the outputs in a separate window, press _**Shift+Ctrl+o**_. Hydrogen can create small windows, called watch,  to type and run the codes with messing the main codes, _**Shift+Ctrl+W**_. 
 
 Rbox has menu to run the commands
 
