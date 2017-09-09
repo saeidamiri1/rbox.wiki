@@ -44,7 +44,7 @@ Rbox has menu to run the commands
 
 **Note**: the recalling help in the text editor does not provide a good windows, to have a better presentation, add the  `` display`` function before ``help``, for instance to see the help about ``mean``, type ``display(help(mean))``. The function ``display()`` is very useful to see the output in the editor. 
 
-**Note**: The size of plot might not be desirable, you can easily get the appropriate one using ```options()```, see the followings
+**Note**: The size of plot might not be desirable, Watch's window (_**Shift+Ctrl+W**_) provides better place to run plot, otherwise you can easily get a good figure using changing the ```options()```, see the followings
 
 ```
 library(repr)
