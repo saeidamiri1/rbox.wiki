@@ -1,9 +1,9 @@
 ## Shortcut  Keys 
 ------------------
 
-_**Shift+Ctrl+L**_: select Gramar
+_**Shift+Ctrl+L**_: Select Gramar
 
-_**Shift+Ctrl+K**_: select Kernel
+_**Shift+Ctrl+K**_: Select Kernel
 
 _**Shift+Ctrl+W**_: Open Watch
 
