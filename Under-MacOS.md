@@ -33,7 +33,7 @@ The code can be run inline, the package Hydrogen provides a modern approach of u
 
   ![rec1](https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/rec1.gif)
 
-The Atom should recognize the kernel, you should see <img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/Ridle.png"  width="50" height="20"> which means Atom has access the R's kernel, otherwise you should manually choose the R's kernel from the menu _Packages\rbox\Select kernel_  (_**Shift+Ctrl+L**_) as the kernel of editor. Then select scripts and pressing _**cmd+enter**_ to run it. If you want to have the outputs in a separate window, press _**Shift+Ctrl+o**_. Hydrogen can create small windows, called watch,  to type and run the codes with messing the main codes, _**Shift+Ctrl+W**_. 
+The Atom should recognize the kernel, you should see <img src="https://raw.githubusercontent.com/saeidamiri1/generalfiles/master/Ridle.png"  width="50" height="20"> which means Atom has access the R's kernel, otherwise you should manually choose the R's kernel from the menu _Packages>Rbox>Select kernel_  (_**Shift+Ctrl+L**_) as the kernel of editor. Then select scripts and pressing _**cmd+enter**_ to run it. If you want to have the outputs in a separate window, press _**Shift+Ctrl+o**_. Hydrogen can create small windows, called watch,  to type and run the codes with messing the main codes, _**Shift+Ctrl+W**_. 
 
 Rbox has menu to run the commands
 
