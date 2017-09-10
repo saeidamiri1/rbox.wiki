@@ -5,10 +5,10 @@ R is a central aspect in the applied sciences to write program and communing cod
 First install necessary packages: [Installation](https://github.com/saeidamiri1/rbox/wiki/Installation)
 
 If you want to use Rbox under macOS, read
-[Use under macOS](https://github.com/saeidamiri1/rbox/wiki/Under-MacOS)
+[Use under macOS](https://github.com/saeidamiri1/rbox/wiki/Use-under-macOS)
 
 Under Windows, read 
-[Use under Win\Linux](https://github.com/saeidamiri1/rbox/wiki/Under-Win-and-Linux)
+[Use under Win\Linux](https://github.com/saeidamiri1/rbox/wiki/Use-under-Win%5CLinux)
 
 Any feedback is really appreciated, please report bugs, typos or any comments to me:
 [issues](https://github.com/saeidamiri1/rbox/issues)
