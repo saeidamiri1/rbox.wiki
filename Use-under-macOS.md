@@ -1,23 +1,20 @@
 ## Shortcut  Keys 
 ------------------
+_**Shift+ctrl+L**_: Select Gramar
 
-_**Shift+Ctrl+L**_: Select Gramar
+_**alt+ctrl+W**_: Open Watch
 
-_**Shift+Ctrl+K**_: Select Kernel
+_**alt+ctrl+E**_: Remove Watch
 
-_**Shift+Ctrl+W**_: Open Watch
+_**alt+ctrl+O**_: Show the result in new window
 
-_**Shift+Ctrl+E**_: Remove Watch
+_**cmd+enter**_: Run code in-line
 
-_**Shift+Ctrl+O**_: Show the result in new window
+_**ctrl+c**_: Interrupt R
 
-_**Cmd+enter**_: Run code in-line
+_**alt+ctrl+Q**_:  Quit or shutdown R 
 
-_**Ctrl+C**_: Interrupt R
-
-_**Shift+Ctrl+Q**_:  Quit or shutdown R 
-
-_**Shift+Ctrl+R**_: Restart R
+_**alt+ctrl+R**_: Restart R
 
 _**Shift+Alt+R**_: Paste scripts in Terminal
 
